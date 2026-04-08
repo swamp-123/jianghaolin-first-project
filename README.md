@@ -7,8 +7,5 @@
 本项目主要用于学习GitHub操作流程，以下是基本使用步骤：
 1. **克隆仓库到本地**  
    ```bash
-   git clone https://github.com/[你的用户名]/[你的仓库名].git
-   echo "Hello GitHub!" > test.txt  # 创建测试文件
-git add .
-git commit -m "Add test file"
-git push origin main
+   git clone https://github.com/swamp-123/jianghaolin.git
+   
